@@ -42,8 +42,6 @@ The main deliverable of this project is an interactive Power BI dashboard that v
 - Correlations between experience, education, and salary
 - Common learning resources and career progression paths
 
-**Sample screenshots:**  
-*(Insert dashboard screenshots here)*
 
 ## Key Insights
 
